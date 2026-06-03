@@ -1,0 +1,139 @@
+{
+  "1.pdf": {
+    "class": "Invoice",
+    "invoice_number": "1001",
+    "date": "2025-06-16",
+    "company": "Pioneer Ltd",
+    "total_amount": "$2073.00"
+  },
+  "10.pdf": {
+    "class": "Resume",
+    "name": "Jane Smith",
+    "email": "jane.smith@example.com",
+    "phone": "+1-555-486-5877",
+    "skills": [
+      "AI",
+      "software engineering"
+    ],
+    "experience_years": "1"
+  },
+  "11.pdf": {
+    "class": "Resume",
+    "name": "Ali Khan",
+    "email": "ali.khan@example.com",
+    "phone": "+1-555-980-6266",
+    "skills": [
+      "AI",
+      "software engineering"
+    ],
+    "experience_years": "4"
+  },
+  "12.pdf": {
+    "class": "Resume",
+    "name": "Maria Garcia",
+    "email": "maria.garcia@example.com",
+    "phone": "+1-555-233-1405",
+    "skills": [
+      "AI",
+      "software engineering"
+    ],
+    "experience_years": "1"
+  },
+  "13.pdf": {
+    "class": "Resume",
+    "name": "David Lee",
+    "email": "david.lee@example.com",
+    "phone": "+1-555-305-2284",
+    "skills": [
+      "AI",
+      "software engineering"
+    ],
+    "experience_years": "2"
+  },
+  "14.pdf": {
+    "class": "Bill",
+    "account_number": "ACC-49575",
+    "date": "2025-05-24",
+    "usage_kwh": "406",
+    "amount_due": "$193.00"
+  },
+  "15.pdf": {
+    "class": "Bill",
+    "account_number": "ACC-55530",
+    "date": "2025-02-12",
+    "usage_kwh": "855",
+    "amount_due": "$622.00"
+  },
+  "16.pdf": {
+    "class": "Bill",
+    "account_number": "ACC-33934",
+    "date": "2025-06-12",
+    "usage_kwh": "558",
+    "amount_due": "$345.00"
+  },
+  "17.pdf": {
+    "class": "Bill",
+    "account_number": "ACC-77424",
+    "date": "2025-04-25",
+    "usage_kwh": "384",
+    "amount_due": "$402.00"
+  },
+  "18.pdf": {
+    "class": "Bill",
+    "account_number": "ACC-41029",
+    "date": "2025-06-11",
+    "usage_kwh": "871",
+    "amount_due": "$127.00"
+  },
+  "2.pdf": {
+    "class": "Invoice",
+    "invoice_number": "1002",
+    "date": "2025-03-25",
+    "company": "Pioneer Ltd",
+    "total_amount": "$2996.00"
+  },
+  "3.pdf": {
+    "class": "Invoice",
+    "invoice_number": "1003",
+    "date": "2025-06-24",
+    "company": "GlobalTech",
+    "total_amount": "$4806.00"
+  },
+  "4.pdf": {
+    "class": "Invoice",
+    "invoice_number": "1004",
+    "date": "2025-03-26",
+    "company": "Acme Corp",
+    "total_amount": "$1955.00"
+  },
+  "5.pdf": {
+    "class": "Invoice",
+    "invoice_number": "1005",
+    "date": "2025-06-10",
+    "company": "Bright Future LLC",
+    "total_amount": "$3612.00"
+  },
+  "6.pdf": {
+    "class": "Other",
+    "summary": "General document"
+  },
+  "7.pdf": {
+    "class": "Other",
+    "summary": "General document"
+  },
+  "8.pdf": {
+    "class": "Other",
+    "summary": "General document"
+  },
+  "9.pdf": {
+    "class": "Resume",
+    "name": "John Doe",
+    "email": "john.doe@example.com",
+    "phone": "+1-555-799-6125",
+    "skills": [
+      "AI",
+      "software engineering"
+    ],
+    "experience_years": "5"
+  }
+}
